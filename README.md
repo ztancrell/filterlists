@@ -13,3 +13,7 @@ Startpage business model ([blog post](https://www.startpage.com/privacy-please/s
 Swisscows business model ([Advertising at Swisscows](https://swisscows.com/en/privacy))
 
 If you do not want to whitelist ads, just don't use this filterlist. Ublock Origin (with default settings) should block any and all ads.
+
+## License
+
+GPL-3.0; see [LICENSE](LICENSE).
