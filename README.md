@@ -2,8 +2,7 @@
 
 # Filterlists
 
-> [!NOTE]
-> **By hand, AI-improved** <sup>[About my tags](https://github.com/ztancrell)</sup>
+[![By hand, AI-improved](https://raw.githubusercontent.com/ztancrell/ztancrell/main/imgs/by-hand-ai-improved.svg)](https://github.com/ztancrell)
 
 Ublock Origin filter to support [DuckDuckGo](https://www.duckduckgo.com), [Startpage](https://www.startpage.com) and [Swisscows](https://www.swisscows.com) by whitelisting their ads. 
 
